@@ -205,9 +205,9 @@ Beispiele:
 - [x] erledigte Aufgabe
 -->
 
-- [ ] Funktion planen und Struktur sauberer machen
-- [ ] Tests erweitern
-- [ ] Github fertigstellen
+- [x] Funktion planen und Struktur sauberer machen
+- [x] Tests erweitern
+- [x] Github fertigstellen
 
 
 #### Tagesreflexion
@@ -218,8 +218,7 @@ Nicht wiederholen, was die Checkboxen schon aussagen.
 Umfang: 50 - 100 Wörter (ungefähr 3 - 6 Sätze)
 -->
 
-...Ihr Text...
-
+Heute konnte ich die Funktion planen und die Struktur sauberer machen. Ausserdem habe ich die Tests erweitert und GitHub fertiggestellt. Insgesamt bin ich gut vorangekommen und habe die Aufgaben erfolgreich abgeschlossen.
 
 <!--
 Fügen Sie hier die weiteren Tage der Lernperiode ein.
@@ -236,9 +235,9 @@ Beispiele:
 - [x] erledigte Aufgabe
 -->
 
-- [ ] ...Ihr Text...
-- [ ] ...Ihr Text...
-- [ ] ...Ihr Text...
+- [ ] Code weiter verbessern und aufräumen
+- [ ] Projekt fertigstellen
+- [ ] Github erledigen
 
 
 #### Tagesreflexion
